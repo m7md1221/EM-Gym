@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/eayssss/eayssss.iml" filepath="$PROJECT_DIR$/eayssss/eayssss.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/gymem.iml" filepath="$PROJECT_DIR$/.idea/gymem.iml" />
+    </modules>
+  </component>
+</project>
